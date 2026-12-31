@@ -30,9 +30,9 @@ export const grad = (id, colors, coords = '') =>
   '</linearGradient>';
 export const mono = (str, size, x, y, fill, space = 0) =>
   `<text x="${x}" y="${y}" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="${size}" font-weight="600" letter-spacing="${space}" fill="${fill}">${str}</text>`;
-export function display(str, size, x, y, fill, tracking = -0.047) {
-  const k = size / inter.unitsPerEm;
-  const { glyphs, positions } = inter.layout(str);
+export function display(str, size, x, y, fill, tracking = -0.047, face = inter) {
+  const k = size / face.unitsPerEm;
+  const { glyphs, positions } = face.layout(str);
   const data = glyphs
     .map(({ path }, i) => {
       const pos = positions[i];

@@ -4,6 +4,7 @@ import { rack, rackDefs, rackMotion } from './rack.mjs';
 
 import { parallel, snapshots } from './jobs.mjs';
 import { workflow } from './workflow.mjs';
+import { tameBanners } from './tame.mjs';
 
 function grid() {
   let d = '';
@@ -68,5 +69,6 @@ save('workflow', 1200, 304, route, workflow());
 save('workflow-mobile', 640, 552, route, workflow(true));
 save('footer-dark', 1200, 82, 'Voltium', footer(true));
 save('footer-light', 1200, 82, 'Voltium', footer(false));
+tameBanners();
 
 if (process.argv.includes('--share')) save('share', 1200, 630, name, hero(false, true));
