@@ -33,8 +33,8 @@ function hero(phone = false, share = false) {
   return { defs, css: share ? '' : rackMotion, body };
 }
 const name = 'Voltium. A machine for every task. Linux microVMs for agents and CI.';
-save('voltium', 1200, 572, name, hero());
-save('voltium-mobile', 720, 902, name, hero(true));
+save('hero', 1200, 572, name, hero());
+save('hero-mobile', 720, 902, name, hero(true));
 
 function examples(phone) {
   const a = parallel(),
@@ -62,8 +62,8 @@ function footer(dark) {
 }
 const runs = 'Parallel runs and snapshots. Serve three copies of an app on port 3000, or restore a saved machine.';
 const route = 'A CLI or SDK request goes through the control plane to a host that boots a Linux microVM.';
-save('parallel-runs', 1216, 424, runs, examples(false));
-save('parallel-runs-mobile', 600, 864, runs, examples(true));
+save('workloads', 1216, 424, runs, examples(false));
+save('workloads-mobile', 600, 864, runs, examples(true));
 save('workflow', 1200, 304, route, workflow());
 save('workflow-mobile', 640, 552, route, workflow(true));
 save('footer-dark', 1200, 82, 'Voltium', footer(true));

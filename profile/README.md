@@ -1,8 +1,8 @@
 <!-- To rebuild the illustrations, run npm ci && npm run build in profile/art. -->
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="/profile/assets/voltium-mobile.svg">
-    <img src="/profile/assets/voltium.svg" width="100%" alt="Voltium. A machine for every task. Linux microVMs for agents and CI.">
+    <source media="(max-width: 600px)" srcset="/profile/assets/hero-mobile.svg">
+    <img src="/profile/assets/hero.svg" width="100%" alt="Voltium. A machine for every task. Linux microVMs for agents and CI.">
   </picture>
 </p>
 
@@ -10,8 +10,8 @@
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="/profile/assets/parallel-runs-mobile.svg">
-    <img src="/profile/assets/parallel-runs.svg" width="100%" alt="Parallel runs and snapshots. Three machines each serve an app on port 3000. A stack of saved states rolls back in time.">
+    <source media="(max-width: 600px)" srcset="/profile/assets/workloads-mobile.svg">
+    <img src="/profile/assets/workloads.svg" width="100%" alt="Parallel runs and snapshots. Three machines each serve an app on port 3000. A stack of saved states rolls back in time.">
   </picture>
 </p>
 
