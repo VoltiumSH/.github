@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 344" width="1120" height="344" role="img" aria-label="Two independent agent runs from a single Linux image">
+  <style>
+    text { font: 600 34px Inter, -apple-system, Arial, sans-serif; letter-spacing: -1px; fill: #FAFBFA }
+    .wire { stroke: #586066; stroke-width: 4; fill: none }
+    .pulse { stroke: #C0FA38; stroke-width: 5; stroke-dasharray: 22 138; stroke-linecap: round; fill: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: send 3.2s linear infinite }
+      @keyframes send { to { stroke-dashoffset: -320 } }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.6" fill="#474D52"/>
+    </pattern>
+    <g id="server">
+      <path d="M5 18L59 0L95 18L95 82L59 100L5 82L5 57L53 73L53 66L5 50L5 25L59 43L59 36L5 18ZM13 36.167L28 41.167L28 49.167L13 44.167L13 36.167ZM13 68.167L28 73.167L28 81.167L13 76.167L13 68.167Z" fill-rule="evenodd" fill="#C0FA38"/>
+    </g>
+    <g id="agent">
+      <rect width="264" height="102" rx="16" fill="#33383D" stroke="#555C62" stroke-width="2"/>
+      <g transform="translate(19 19) scale(.64)">
+        <path d="M74 7.5L83 12L61 44L82 44L41 94L31 90.667L55 57L34 57L74 7.5Z" fill-rule="evenodd" fill="#C0FA38"/>
+      </g>
+    </g>
+    <path id="routes" d="M224 172H308V116Q308 92 332 92H400M308 172V228Q308 252 332 252H400M664 92H810M664 252H810"/>
+  </defs>
+  <rect width="1120" height="344" fill="#232629"/>
+  <rect width="1120" height="344" fill="url(#grid)" opacity=".62"/>
+  <g>
+    <use href="#routes" class="wire"/>
+    <use href="#routes" class="pulse"/>
+    <circle cx="308" cy="172" r="8" fill="#C0FA38"/>
+    <circle cx="224" cy="172" r="6" fill="#C0FA38"/>
+  </g>
+  <use href="#server" transform="translate(91 83) scale(1.15)"/>
+  <text x="148" y="255" text-anchor="middle">Linux image</text>
+  <use href="#agent" x="400" y="41"/>
+  <use href="#agent" x="400" y="201"/>
+  <text x="493" y="104">Agent A</text>
+  <text x="493" y="264">Agent B</text>
+  <g stroke="#C0FA38" stroke-width="5" fill="#232629" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="839" cy="92" r="26"/>
+    <path d="M827 92l8 8 16-17"/>
+    <path d="M811 241l28-14 28 14-28 14zM811 254l28 14 28-14M811 267l28 14 28-14"/>
+  </g>
+  <text x="889" y="104">Passed</text>
+  <text x="889" y="264">Snapshot</text>
+</svg>
