@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2408" height="480" viewBox="0 0 602 120" aria-label="Voltium" role="img">
+<g transform="translate(0 6) scale(1)">
+<g transform="translate(0 -1.5) scale(1.11)">
+<path d="M5 18L59 0L74 7.5L52.674 33.891L5 18ZM83 12L95 18L95 82L59 100L41 94L82 44L61 44L83 12ZM31 90.667L5 82L5 57L45.4 70.467L31 90.667ZM49.432 64.811L5 50L5 25L48.218 39.406L34 57L55 57L49.432 64.811ZM13 36.167L28 41.167L28 49.167L13 44.167L13 36.167ZM13 68.167L28 73.167L28 81.167L13 76.167L13 68.167Z" fill-rule="evenodd" fill="#C0FA38"/>
+</g>
+<g transform="translate(130 0) scale(1)">
+<g fill="#FAFBFA">
+<path transform="translate(0 0)" d="M0 25H19.5L36.5 77L53.5 25H73L46.5 96H26.5Z"/>
+<path transform="translate(70 0)" d="M36.5 23.5C58 23.5 73 38.8 73 60.5C73 82.2 58 97.5 36.5 97.5C15 97.5 0 82.2 0 60.5C0 38.8 15 23.5 36.5 23.5ZM36.5 39C25.6 39 18.5 47.5 18.5 60.5C18.5 73.5 25.6 82 36.5 82C47.4 82 54.5 73.5 54.5 60.5C54.5 47.5 47.4 39 36.5 39Z"/>
+<path transform="translate(151 0)" d="M0 0H18V96H0Z"/>
+<path transform="translate(175 0)" d="M0 25H12V5H30V25H47V40H30V71C30 78.2 33.3 81 40.2 81H47V96H36C19.5 96 12 88.5 12 72V40H0Z"/>
+<path transform="translate(230 0)" d="M0 25H18V96H0ZM9 -4A10.5 10.5 0 1 1 9 17A10.5 10.5 0 1 1 9 -4Z"/>
+<path transform="translate(258 0)" d="M0 25H18V65C18 76 22.5 81.5 32 81.5C41.3 81.5 48 75.5 48 63V25H66V96H48.5V85.4C44 93.3 36.6 97.5 26 97.5C9.4 97.5 0 87 0 69Z"/>
+<path transform="translate(334 0)" d="M0 25H17.5V35.5C21.4 28.1 28.7 23.5 39 23.5C49.3 23.5 56.3 28 60 36.4C65 28 73.1 23.5 84 23.5C99 23.5 108 33.6 108 50V96H90V54C90 44.2 85.7 39.5 77.6 39.5C68.3 39.5 63 45.6 63 56V96H45V54C45 44.2 40.7 39.5 32.6 39.5C23.8 39.5 18 45.6 18 56V96H0Z"/>
+<path transform="translate(451 0)" d="M10.5 76A10.5 10.5 0 1 1 10.5 97A10.5 10.5 0 1 1 10.5 76Z"/>
+</g>
+</g>
+</g>
+</svg>

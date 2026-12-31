@@ -1,19 +1,43 @@
-<img src="/profile/assets/voltium.svg" width="100%" alt="Voltium">
+<!-- To rebuild the illustrations, run npm ci && npm run build in profile/art. -->
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="/profile/assets/voltium-mobile.svg">
+    <img src="/profile/assets/voltium.svg" width="100%" alt="Voltium. A machine for every task. Linux microVMs for agents and CI.">
+  </picture>
+</p>
 
-## A microVM for every task
+**Voltium** is a [tame.gg](https://tame.gg) subsidiary building cloud infrastructure for developers and AI agents. Our first release will use [Firecracker](https://github.com/firecracker-microvm/firecracker) microVMs to give each job its own Linux kernel, filesystem and network stack.
 
-**Voltium** is a [tame.gg](https://tame.gg) subsidiary building cloud infrastructure for AI agents and CI pipelines. We’re developing a CLI and API so you can give each job its own isolated Linux virtual machine.
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="/profile/assets/parallel-runs-mobile.svg">
+    <img src="/profile/assets/parallel-runs.svg" width="100%" alt="Parallel runs and snapshots. Three machines each serve an app on port 3000. A stack of saved states rolls back in time.">
+  </picture>
+</p>
 
-## Two agents, one bug
+**Run three branches on the same port.** Give three coding agents separate checkouts and test databases. Each gets its own machine, so all three can start the app on `localhost:3000` and run the same browser tests at once.
 
-A checkout test is off by a cent. One coding agent tries rounding each line item. Another tries rounding the total. Here’s how we plan to let you compare the two fixes.
+**Reopen a failed build.** Have CI save a snapshot when an overnight build fails. In the morning, restore the machine, inspect the generated files and rerun the failing command with the same dependencies.
 
-<img src="/profile/assets/parallel-runs.svg" width="100%" alt="Two agents start from the same Linux image. Agent A’s tests pass. Agent B’s test fails, and its machine is saved as a snapshot.">
+## How a job runs
 
-1. **Start from the same image.** Give both agents the same commit, dependencies and test data.
-2. **Run both fixes in parallel.** Each agent can start the app on `localhost:3000` and reset its database without affecting the other.
-3. **Revisit the failure.** Agent A’s fix passes. Agent B’s fails. Restore a snapshot of B’s machine to inspect the cart, check the rounding and rerun the test.
+<p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="/profile/assets/workflow-mobile.svg">
+    <img src="/profile/assets/workflow.svg" width="100%" alt="The CLI or SDK sends a request to the control plane. A host boots a Linux microVM to run the command.">
+  </picture>
+</p>
 
----
+1. **Request a machine.** Choose a Linux image, CPU count and memory limit through the CLI, SDK or API.
+2. **Find a host.** The control plane schedules the job on a physical server with enough capacity.
+3. **Boot Linux.** The host starts a Firecracker microVM with the kernel and root filesystem for that image.
+4. **Run the command.** A guest agent inside the VM starts your process and sends back its output and exit code.
 
-[Meet the team](https://tame.gg/devs) · [More from tame.gg](https://github.com/tame-gg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="/profile/assets/footer-dark.svg">
+  <img src="/profile/assets/footer-light.svg" width="100%" alt="">
+</picture>
+
+<p align="center">
+  <a href="https://tame.gg">tame.gg</a> &nbsp;·&nbsp; <a href="https://tame.gg/devs">Team</a> &nbsp;·&nbsp; <a href="https://github.com/tame-gg">GitHub</a>
+</p>
