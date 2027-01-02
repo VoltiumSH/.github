@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-**Voltium** is a [tame.gg](https://tame.gg) subsidiary building cloud infrastructure for developers and AI agents. Our first release will use [Firecracker](https://github.com/firecracker-microvm/firecracker) microVMs to give each job its own Linux kernel, filesystem and network stack.
+**Voltium** builds cloud infrastructure for developers and AI agents. Our first release will use [Firecracker](https://github.com/firecracker-microvm/firecracker) microVMs to give each job its own Linux kernel, filesystem and network stack.
 
 <p>
   <picture>
@@ -37,18 +37,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="/profile/assets/footer-dark.svg">
   <img src="/profile/assets/footer-light.svg" width="100%" alt="">
 </picture>
-
-<p>
-  <a href="https://tame.gg">
-    <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="/profile/assets/tame-mobile-dark.svg">
-      <source media="(max-width: 600px)" srcset="/profile/assets/tame-mobile-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="/profile/assets/tame-dark.svg">
-      <img src="/profile/assets/tame-light.svg" width="100%" alt="Visit tame.gg. Small team. Useful tools.">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://tame.gg">tame.gg</a> &nbsp;·&nbsp; <a href="https://tame.gg/devs">Team</a> &nbsp;·&nbsp; <a href="https://github.com/tame-gg">GitHub</a>
-</p>
